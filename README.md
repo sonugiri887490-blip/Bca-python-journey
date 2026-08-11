@@ -6,8 +6,8 @@ This repository is my daily Python learning journey. I will upload my daily prac
 
 ## 📚 What I am learning
 - Day 1: Variables, print() and f-strings
-- Day 2: Coming soon...
-
+- Day 2: input(), type casting and if-elif-else
+  
 ## 🎯 My Goal
 To become a Python Developer and get a good placement after BCA.
 
