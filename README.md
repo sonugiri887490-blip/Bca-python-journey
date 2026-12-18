@@ -1,16 +1,17 @@
+Coding & AI Data Analysis Journey 🚀
 
-# BCA Python Journey 🐍
-Hi, I am Sonu Giri | BCA 1st Year Student
+Hi, I am Sonu Giri | BCA Student & AI Trainer / Coding Specialist
+This repository showcases my programming practice, data structures, database queries, and AI evaluation utilities across multiple languages.
 
-This repository is my daily Python learning journey. I will upload my daily practice code here.
+💻 Languages & Skills Covered
 
-## 📚 What I am learning
-- Day 1: Variables, print() and f-strings
-- Day 2: input(), type casting and if-elif-else
-  
-## 🎯 My Goal
-To become a Python Developer and get a good placement after BCA.
+• C (student_records.c): Structures and basic memory handling
+• C++ (binary_search.cpp): Object-Oriented Programming & Binary Search algorithms
+• Java (TaskEvaluator.java): Collections and data aggregation logic
+• Python (data_analyzer.py): Text processing, lexical diversity, and LLM response evaluation
+• JavaScript (task_validator.js): Input validation and array mapping
+• SQL (contributor_queries.sql): Relational schema design and analytical queries
 
-## 🚀 How to run this code
-```bash
-python day1.py
+🎯 My Goal
+
+To build strong software development and AI data evaluation skills while completing my BCA degree.
